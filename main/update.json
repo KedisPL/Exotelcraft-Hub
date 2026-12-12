@@ -1,10 +1,10 @@
 {
-	"enabled": "true",
-	"version": "6.6.1",
-	"protocolVersion": 14,
-	"title": "What's new in 6.6.1?",
-	"description": "A new version is here with support for 26.3 and several bug fixes!",
-	"downloadLink": "",
-	"image": "https://raw.githubusercontent.com/KedisPL/Exotelcraft-Hub/main/main/images/update_image.png",
-	"changelogLink": "https://modrinth.com/mod/exotelcraft/changelog"
+  "enabled": "true",
+  "version": "6.7.0",
+  "protocolVersion": 15,
+  "title": "What's new in 6.7.0?",
+  "description": "New update is here with a release for Minecraft 26.4! It has some new things such as rare Blogre Trees on Blogre Plains when the 7.0.0 experiment is enabled or 25w14craftmine Player Unlocks revoking and changes as well as bug fixes!",
+  "downloadLink": "",
+  "image": "https://raw.githubusercontent.com/KedisPL/Exotelcraft-Hub/main/main/images/update_image.png",
+  "changelogLink": "https://modrinth.com/mod/exotelcraft/changelog"
 }
